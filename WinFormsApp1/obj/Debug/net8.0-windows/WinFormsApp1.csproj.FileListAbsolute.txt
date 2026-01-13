@@ -1,0 +1,6 @@
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\WinFormsApp1\obj\Debug\net8.0-windows\InventarioApp.Venta.resources
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache

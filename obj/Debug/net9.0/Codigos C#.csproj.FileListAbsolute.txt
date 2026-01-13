@@ -1,0 +1,14 @@
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\obj\Debug\net9.0\Codigos C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\obj\Debug\net9.0\Codigos C#.AssemblyInfoInputs.cache
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\obj\Debug\net9.0\Codigos C#.AssemblyInfo.cs
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\obj\Debug\net9.0\Codigos C#.csproj.CoreCompileInputs.cache
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\bin\Debug\net9.0\Codigos C#.exe
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\bin\Debug\net9.0\Codigos C#.deps.json
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\bin\Debug\net9.0\Codigos C#.runtimeconfig.json
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\bin\Debug\net9.0\Codigos C#.dll
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\bin\Debug\net9.0\Codigos C#.pdb
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\obj\Debug\net9.0\Codigos C#.dll
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\obj\Debug\net9.0\refint\Codigos C#.dll
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\obj\Debug\net9.0\Codigos C#.pdb
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\obj\Debug\net9.0\Codigos C#.genruntimeconfig.cache
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\obj\Debug\net9.0\ref\Codigos C#.dll

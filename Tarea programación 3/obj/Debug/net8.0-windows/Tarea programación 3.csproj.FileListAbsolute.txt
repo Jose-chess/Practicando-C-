@@ -1,0 +1,16 @@
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\bin\Debug\net8.0-windows\Tarea programación 3.exe
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\bin\Debug\net8.0-windows\Tarea programación 3.deps.json
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\bin\Debug\net8.0-windows\Tarea programación 3.runtimeconfig.json
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\bin\Debug\net8.0-windows\Tarea programación 3.dll
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\bin\Debug\net8.0-windows\Tarea programación 3.pdb
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\Tarea programación 3.csproj.GenerateResource.cache
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\Tarea programación 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\Tarea programación 3.AssemblyInfoInputs.cache
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\Tarea programación 3.AssemblyInfo.cs
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\Tarea programación 3.csproj.CoreCompileInputs.cache
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\Tarea programación 3.dll
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\refint\Tarea programación 3.dll
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\Tarea programación 3.pdb
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\Tarea programación 3.genruntimeconfig.cache
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\ref\Tarea programación 3.dll
+C:\Users\jimen\OneDrive\Desktop\Codigos C#\Tarea programación 3\obj\Debug\net8.0-windows\Tarea_programación_3.Calculadora.resources
